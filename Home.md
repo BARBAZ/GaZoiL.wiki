@@ -1,1 +1,1 @@
-![image](https://lh5.googleusercontent.com/fOgWBUSkJKZScs3JHpKdt9mIO3UsO7BVFLTnWjfkK6qPKb_eeu5m05cQ2gW8gG_CmfbihcRpCf2HdFJmta6O=w2560-h1326)
+![Diagram](https://user-images.githubusercontent.com/10101442/97446288-85dd6080-192e-11eb-903b-d908fc2065fa.png)
